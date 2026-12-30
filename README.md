@@ -11,4 +11,6 @@ Site oficial da **PrimeWeb**, empresa de criação de sites modernos, rápidos e
 - ⚡ Design rápido e responsivo
 - 🌐 Hospedagem e domínio
 ---
-💜 *PrimeWeb — Tecnologia que conecta*
+### 👨‍💻 Feito por Jackson Gabriel
+💻 Desenvolvedor Web · 🏢 [PrimeWeb](https://prime-webio.vercel.app) · 📸 [@primewebio](https://www.instagram.com/primewebio/)
+⭐ Gostou do projeto? Deixe uma estrela!
